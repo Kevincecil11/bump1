@@ -1,0 +1,7 @@
+{
+  "name": "G-Meter Log Analyzer",
+  "description": "An admin web app to analyze G-meter CSV logs, detect vertical acceleration spikes (road bumps), map them, and export the results.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
